@@ -1,0 +1,21 @@
+name: name-priors-kg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.7
+  - pip
+  - numpy=2.3.3
+  - pandas=2.3.2
+  - scipy=1.16.1
+  - matplotlib=3.10.6
+  - networkx=3.5
+  - pyyaml=6.0.3
+  - openpyxl=3.1.5
+  - pytest
+  - pip:
+      - pydantic==2.12.4
+      - pydantic-settings==2.11.0
+      - openai==2.41.0
+      - langchain-core==1.0.4
+      - langchain-openai==1.0.2
+      - -e ./knowledge_graph

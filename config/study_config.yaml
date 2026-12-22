@@ -1,0 +1,26 @@
+# Experimental protocol configuration for "Disentangling the contributions of intrinsic knowledge and supplied evidence in language models for biomedical discovery"
+# Paths and API endpoints are supplied via CLI flags or environment variables (never hardcoded).
+split: random
+relations: [Target_Disease, Biomarker_Disease, Suppression]
+queries_per_relation: 100
+candidate_regimes: [rand, mixed]   # mixed = HARD in the manuscript
+num_candidates: 20
+candidate_seeds: [42, 43]
+query_sampling_seeds:
+  Target_Disease: 1700
+  Suppression: 1701
+  Biomarker_Disease: 1702
+context_seed: 1703
+block_shuffle_seed: 4703
+bootstrap_seed: 2301
+bootstrap_replicates: 10000
+equivalence_margin_mrr: 0.05
+head_context_budget: 30
+candidate_context_budget: 5
+llm_shuffle_count: 3
+scoring_mode: listwise
+temperature: 0.0
+reasoning_effort: low
+max_completion_tokens: 65536
+evidence_scope: union
+relation_graph_scope: full

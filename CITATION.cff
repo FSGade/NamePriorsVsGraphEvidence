@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark design, please cite our paper and the Zenodo data deposit."
+title: "NamePriorsVsGraphEvidence: Code for 'Disentangling the contributions of intrinsic knowledge and supplied evidence in language models for biomedical discovery'"
+type: software
+license: MIT
+repository-code: "https://github.com/FSGade/NamePriorsVsGraphEvidence"
+authors:
+  - family-names: "Gade"
+    given-names: "Frederik Steensgaard"
+  - family-names: "Kitchen"
+    given-names: "Robert R."
+  - family-names: "Lund"
+    given-names: "Ole"
+  - family-names: "Zepeda Mendoza"
+    given-names: "Marie Lisandra"
+preferred-citation:
+  type: article
+  title: "Disentangling the contributions of intrinsic knowledge and supplied evidence in language models for biomedical discovery"
+  authors:
+    - family-names: "Gade"
+      given-names: "Frederik Steensgaard"
+    - family-names: "Kitchen"
+      given-names: "Robert R."
+    - family-names: "Lund"
+      given-names: "Ole"
+    - family-names: "Zepeda Mendoza"
+      given-names: "Marie Lisandra"
+  year: 2026
+references:
+  - type: dataset
+    title: "Derived data for: Disentangling the contributions of intrinsic knowledge and supplied evidence in language models for biomedical discovery"
+    authors:
+      - family-names: "Gade"
+        given-names: "Frederik Steensgaard"
+      - family-names: "Kitchen"
+        given-names: "Robert R."
+      - family-names: "Lund"
+        given-names: "Ole"
+      - family-names: "Zepeda Mendoza"
+        given-names: "Marie Lisandra"
+    doi: "10.5281/zenodo.24925777"
+    license: CC-BY-4.0

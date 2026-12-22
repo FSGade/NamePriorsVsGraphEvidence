@@ -1,0 +1,139 @@
+{
+  "n_queries_per_regime": 30,
+  "bootstrap_seed": 2301,
+  "replicates": 2000,
+  "regimes": {
+    "RAND": {
+      "baselines": {
+        "chance": 0.1798869828571841,
+        "context_count": 0.268062317039354,
+        "training_degree": 0.3037599645729723
+      },
+      "levels": {
+        "PH_NOCTX": 0.19657078056007365,
+        "PH_CTX": 0.4538542927803764,
+        "PHALL_CTX": 0.4255742737463583,
+        "NAME_NOCTX": 0.560953903791236,
+        "NAME_CTX": 0.5997422604962594,
+        "ULTRA_3g": 0.35223109371135686
+      },
+      "contrasts": {
+        "Delta_name": {
+          "point": 0.3644,
+          "ci95": [
+            0.2441,
+            0.4864
+          ]
+        },
+        "Delta_name_ctx": {
+          "point": 0.1459,
+          "ci95": [
+            0.0753,
+            0.2197
+          ]
+        },
+        "Delta_ctx_ph": {
+          "point": 0.2573,
+          "ci95": [
+            0.14,
+            0.3798
+          ]
+        },
+        "Delta_ctx_name": {
+          "point": 0.0388,
+          "ci95": [
+            -0.0658,
+            0.1413
+          ]
+        },
+        "Interaction_DD": {
+          "point": -0.2185,
+          "ci95": [
+            -0.3368,
+            -0.0985
+          ]
+        },
+        "PHALL_minus_PH_NOCTX": {
+          "point": 0.229,
+          "ci95": [
+            0.1132,
+            0.3454
+          ]
+        },
+        "Flash_PH_CTX_minus_ULTRA_3g": {
+          "point": 0.1016,
+          "ci95": [
+            0.0326,
+            0.1805
+          ]
+        }
+      }
+    },
+    "HARD": {
+      "baselines": {
+        "chance": 0.1798869828571841,
+        "context_count": 0.17305677623905422,
+        "training_degree": 0.1535775873163334
+      },
+      "levels": {
+        "PH_NOCTX": 0.15963534091372067,
+        "PH_CTX": 0.3574489962460809,
+        "PHALL_CTX": 0.29140269199802227,
+        "NAME_NOCTX": 0.37951014659670496,
+        "NAME_CTX": 0.4725013700323298,
+        "ULTRA_3g": 0.24770972083472081
+      },
+      "contrasts": {
+        "Delta_name": {
+          "point": 0.2199,
+          "ci95": [
+            0.1342,
+            0.3135
+          ]
+        },
+        "Delta_name_ctx": {
+          "point": 0.1151,
+          "ci95": [
+            0.0539,
+            0.1852
+          ]
+        },
+        "Delta_ctx_ph": {
+          "point": 0.1978,
+          "ci95": [
+            0.1041,
+            0.2963
+          ]
+        },
+        "Delta_ctx_name": {
+          "point": 0.093,
+          "ci95": [
+            -0.001,
+            0.1904
+          ]
+        },
+        "Interaction_DD": {
+          "point": -0.1048,
+          "ci95": [
+            -0.1743,
+            -0.0361
+          ]
+        },
+        "PHALL_minus_PH_NOCTX": {
+          "point": 0.1318,
+          "ci95": [
+            0.0539,
+            0.2093
+          ]
+        },
+        "Flash_PH_CTX_minus_ULTRA_3g": {
+          "point": 0.1097,
+          "ci95": [
+            0.0354,
+            0.1899
+          ]
+        }
+      }
+    }
+  }
+}
